@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Milk Ledger</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #134e4a;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent-bg: #f0fdfa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.98rem;
+      opacity: 0.92;
+    }
+
+    main {
+      max-width: 860px;
+      margin: -24px auto 48px auto;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 14px 18px;
+      background: var(--accent-bg);
+      border: 1px solid #ccfbf1;
+      border-radius: 12px;
+      margin-bottom: 28px;
+      font-size: 0.92rem;
+      color: var(--primary-dark);
+    }
+
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      color: var(--primary-dark);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    h3 {
+      margin-top: 18px;
+      margin-bottom: 6px;
+      font-size: 1.03rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px 0;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0 0 16px 0;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .highlight-box {
+      background: #f8fafc;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 16px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px 0;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    td {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px;
+      }
+
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      table, thead, tbody, th, td, tr {
+        font-size: 0.88rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>Milk Ledger &mdash; Dairy Sales, Purchase &amp; Payment Ledger App</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="meta">
+        <div><strong>App Name:</strong> Milk Ledger</div>
+        <div><strong>Developer:</strong> Cyberfare Tech</div>
+        <div><strong>Effective Date:</strong> November 21, 2026</div>
+      </div>
+
+      <p>
+        Cyberfare Tech (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) built <strong>Milk Ledger</strong> as a
+        privacy-focused dairy management application for Milkmen, Customers, and Suppliers. This Privacy Policy
+        explains what information is collected, how it is stored and used, the permissions requested on your Android
+        device, and how you can manage or delete your data.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Privacy-First Summary:</strong> Milk Ledger does <strong>not</strong> sell your personal data, does
+        <strong>not</strong> display third-party ads, and keeps full customer/supplier WhatsApp phone numbers strictly
+        on your local device. Online cloud features are used solely to sync your dairy records, restore your data via
+        your Google account, and deliver instant entry notifications to linked customers and suppliers.
+      </div>
+
+      <h2>1. Information We Collect and Process</h2>
+
+      <h3>A. Information Stored Locally on Your Device</h3>
+      <p>
+        Milk Ledger uses an offline-first local database (Android Room) on your device to store the records you enter:
+      </p>
+      <ul>
+        <li><strong>Profile Information:</strong> Business/Dairy name, personal display name, optional profile photo (chosen via Android&rsquo;s system Photo Picker), and optional UPI ID.</li>
+        <li><strong>Ledger &amp; Party Records:</strong> Customer, Supplier, and Buyer names, WhatsApp phone numbers, milk types, session logs (Morning/Evening), quantities, rates, purchase/sale amounts, and payment records.</li>
+        <li><strong>App Lock &amp; Security Credentials:</strong> Your 4-digit PIN and answers to 3 recovery security questions are converted into irreversible SHA-256 cryptographic hashes locally on your device. Plaintext PINs and recovery answers are never transmitted to any server.</li>
+        <li><strong>Local Backup Snapshots:</strong> Offline backup files saved in internal storage or exported to a location of your choice.</li>
+      </ul>
+
+      <h3>B. Information Processed via Online Server (Optional / Online Roles)</h3>
+      <p>
+        When you sign in with Google to use Milkman Online Sync, Gmail Cloud Restore, or the Customer/Supplier Online
+        dashboards, the following data is processed through Google Firebase services:
+      </p>
+      <ul>
+        <li><strong>Google Account Details:</strong> Your Google email address and unique Firebase User ID (UID) to authenticate your session, link authorized online accounts, and enable cloud backup/restore.</li>
+        <li><strong>Masked Contact Identifiers:</strong> Full WhatsApp phone numbers remain strictly on the Milkman&rsquo;s device. Only masked identifiers (such as the last 4 digits, e.g., <code>******XXXX</code>) are stored on the online server to match linked accounts securely.</li>
+        <li><strong>Synced Ledger Entries &amp; Notifications:</strong> Milk sale, purchase, amendment, and payment entries synced to your online diary, along with push notification payloads (up to the last 10 notifications shown in Notification History) and Firebase Cloud Messaging (FCM) device tokens for instant alert delivery.</li>
+      </ul>
+
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li>To record, calculate, and display daily milk sales, purchases, dues, summaries, and payment history.</li>
+        <li>To synchronize entries between a Milkman&rsquo;s ledger and linked Customer Online or Supplier Online accounts.</li>
+        <li>To send instant push notifications when a fresh entry, amendment, or payment is recorded.</li>
+        <li>To allow you to create local backups, export statements, or restore your Milkman records using your signed-in Google account.</li>
+        <li>To protect your ledger with local PIN, recovery questions, and optional device biometric unlock.</li>
+      </ul>
+
+      <h2>3. Device Permissions Used</h2>
+      <p>Milk Ledger requests only the permissions strictly necessary for its features:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Internet &amp; Network State</strong><br />(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
+            <td>Used for Google Sign-In, Firebase Firestore online sync, Gmail cloud restore, and receiving push notifications.</td>
+          </tr>
+          <tr>
+            <td><strong>Contacts (Optional)</strong><br />(<code>READ_CONTACTS</code>)</td>
+            <td>Used only when you explicitly choose to pick a customer or supplier&rsquo;s name and phone number from your phonebook. We never upload, scan, or share your contact list.</td>
+          </tr>
+          <tr>
+            <td><strong>Biometric Hardware (Optional)</strong><br />(<code>USE_BIOMETRIC</code>)</td>
+            <td>Used solely to unlock the app locally with your device&rsquo;s fingerprint or biometric prompt. Milk Ledger never accesses or stores raw biometric data.</td>
+          </tr>
+          <tr>
+            <td><strong>Notifications (Optional)</strong><br />(<code>POST_NOTIFICATIONS</code>)</td>
+            <td>Used on Android 13+ devices to deliver instant alerts when new or updated milk entries and payments are posted.</td>
+          </tr>
+          <tr>
+            <td><strong>Run at Startup</strong><br />(<code>RECEIVE_BOOT_COMPLETED</code>)</td>
+            <td>Restores background notification listeners after your device restarts so linked Customers and Suppliers continue receiving instant alerts.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>Photos &amp; Media:</strong> Milk Ledger uses Android&rsquo;s built-in Photo Picker for selecting profile photos and
+        does not request broad storage or media permissions.
+      </p>
+
+      <h2>4. Third-Party Services &amp; External App Integrations</h2>
+      <ul>
+        <li>
+          <strong>Google Firebase (Authentication, Cloud Firestore &amp; Cloud Messaging):</strong> Used for secure Google
+          Sign-In, real-time online diary synchronization, cloud restore, and instant push notifications. Data handled by
+          Google Firebase is governed by the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>UPI Payment Apps (e.g., Google Pay, PhonePe, Paytm, BHIM):</strong> When you initiate a UPI payment,
+          Milk Ledger opens your chosen UPI app via an Android UPI intent pre-filled with the payee UPI ID, name, and
+          amount. Milk Ledger does <strong>not</strong> process payments, access your bank account, or collect banking
+          credentials or UPI PINs.
+        </li>
+        <li>
+          <strong>WhatsApp / WhatsApp Business:</strong> When you tap to share a statement or payment reminder, Milk
+          Ledger opens WhatsApp with the generated summary or PDF file. Nothing is sent automatically without your
+          explicit action inside WhatsApp.
+        </li>
+      </ul>
+
+      <h2>5. Data Security</h2>
+      <ul>
+        <li>All online communication between Milk Ledger and Firebase is encrypted in transit using HTTPS/TLS.</li>
+        <li>Access to cloud records is protected by Firebase Authentication and strict server-side Firestore Security Rules so only authorized accounts can access their respective diaries.</li>
+        <li>Local app access is protected by a SHA-256 hashed 4-digit PIN and optional Android Biometric authentication.</li>
+        <li>Android cloud auto-backup (<code>allowBackup</code>) is disabled in the app manifest to prevent unintended third-party extraction of local ledger files.</li>
+      </ul>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Automatic 1-Year Local Cleanup:</strong> Milk Ledger includes an optional setting to automatically delete local sales, purchase, and payment records older than 365 days.</li>
+        <li><strong>In-App Control:</strong> You can edit or delete individual customers, suppliers, transactions, and saved internal backups directly within the app, or unlink your online account and sign out of Google at any time from Settings.</li>
+        <li><strong>Local Data Removal:</strong> Uninstalling Milk Ledger permanently removes all locally stored Room database records and internal backup snapshots from your device.</li>
+        <li><strong>Cloud Account &amp; Data Deletion Requests:</strong> To request permanent deletion of all cloud-synced records associated with your Google account from our Firebase Firestore servers, please email us at the contact address below from your registered email address. Verified deletion requests are processed within 30 days.</li>
+      </ul>
+
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>
+        Milk Ledger is a business and household ledger utility not directed to children under the age of 13 (or the
+        minimum age of digital consent in your jurisdiction). We do not knowingly collect personal information from
+        children. If you believe a child has provided personal data through the app, please contact us so we can delete
+        it promptly.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes
+        will be posted on this page with an updated &ldquo;Effective Date.&rdquo; Continued use of Milk Ledger after
+        changes are published constitutes acceptance of the revised policy.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions, privacy concerns, or data deletion requests regarding <strong>Milk Ledger</strong>,
+        please contact us:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Cyberfare Tech</li>
+        <li><strong>Email:</strong> <a href="mailto:support@cyberfaretech.com">support@cyberfaretech.com</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      &copy; 2026 Cyberfare Tech. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
