@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Milk Ledger</title>
+  <title>Privacy Policy — Milkman Ledger</title>
   <style>
     :root {
       --primary: #0f766e;
@@ -14,6 +14,9 @@
       --muted: #475569;
       --border: #e2e8f0;
       --accent-bg: #f0fdfa;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-text: #78350f;
     }
 
     * {
@@ -50,7 +53,7 @@
     }
 
     main {
-      max-width: 860px;
+      max-width: 900px;
       margin: -24px auto 48px auto;
       padding: 0 16px;
     }
@@ -66,18 +69,18 @@
     .meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px 24px;
+      gap: 10px 24px;
       padding: 14px 18px;
       background: var(--accent-bg);
       border: 1px solid #ccfbf1;
       border-radius: 12px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
       font-size: 0.92rem;
       color: var(--primary-dark);
     }
 
     h2 {
-      margin-top: 28px;
+      margin-top: 30px;
       margin-bottom: 10px;
       font-size: 1.25rem;
       color: var(--primary-dark);
@@ -97,7 +100,7 @@
       color: var(--muted);
     }
 
-    ul {
+    ul, ol {
       margin: 0 0 16px 0;
       padding-left: 22px;
       color: var(--muted);
@@ -111,6 +114,14 @@
       color: var(--text);
     }
 
+    code {
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+
     .highlight-box {
       background: #f8fafc;
       border-left: 4px solid var(--primary);
@@ -119,11 +130,31 @@
       margin: 16px 0;
     }
 
+    .ad-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-left: 4px solid #d97706;
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 16px 0;
+      color: var(--warn-text);
+    }
+
+    .ad-box p, .ad-box strong {
+      color: var(--warn-text);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0 20px 0;
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 14px 0 20px 0;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
+      min-width: 540px;
     }
 
     th, td {
@@ -168,8 +199,8 @@
         font-size: 1.6rem;
       }
 
-      table, thead, tbody, th, td, tr {
-        font-size: 0.88rem;
+      table {
+        font-size: 0.86rem;
       }
     }
   </style>
@@ -177,161 +208,291 @@
 <body>
   <header>
     <h1>Privacy Policy</h1>
-    <p>Milk Ledger &mdash; Dairy Sales, Purchase &amp; Payment Ledger App</p>
+    <p>Milkman Ledger &mdash; Dairy Sales, Purchase, Demand &amp; Payment Ledger App</p>
   </header>
 
   <main>
     <div class="card">
       <div class="meta">
-        <div><strong>App Name:</strong> Milk Ledger</div>
+        <div><strong>App Name:</strong> Milkman Ledger</div>
+        <div><strong>Package ID:</strong> <code>com.cyberfaretech.androidapp.milkledger</code></div>
         <div><strong>Developer:</strong> Cyberfare Tech</div>
-        <div><strong>Effective Date:</strong> November 21, 2026</div>
+        <div><strong>Effective Date:</strong> December 4, 2026</div>
       </div>
 
       <p>
-        Cyberfare Tech (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) built <strong>Milk Ledger</strong> as a
-        privacy-focused dairy management application for Milkmen, Customers, and Suppliers. This Privacy Policy
-        explains what information is collected, how it is stored and used, the permissions requested on your Android
-        device, and how you can manage or delete your data.
+        Cyberfare Tech (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) developed <strong>Milkman Ledger</strong>
+        as a dairy management and bookkeeping application for Milkmen, Customers, and Suppliers. This Privacy Policy
+        explains what information is collected, processed, stored, or shared when you use Milkman Ledger, how we handle
+        advertising and user consent, what Android permissions are requested, and how you can access, control, or delete
+        your data in compliance with Google Play Developer Program Policies and applicable privacy laws.
       </p>
 
       <div class="highlight-box">
-        <strong>Privacy-First Summary:</strong> Milk Ledger does <strong>not</strong> sell your personal data, does
-        <strong>not</strong> display third-party ads, and keeps full customer/supplier WhatsApp phone numbers strictly
-        on your local device. Online cloud features are used solely to sync your dairy records, restore your data via
-        your Google account, and deliver instant entry notifications to linked customers and suppliers.
+        <strong>Key Privacy Summary:</strong>
+        <ul style="margin-top: 8px; margin-bottom: 0;">
+          <li>We do <strong>not</strong> sell your personal ledger records or contact book.</li>
+          <li>Full customer and supplier WhatsApp phone numbers remain strictly on your local Android device; only masked identifiers (<code>******XXXX</code>) are used for online account linking.</li>
+          <li>Cloud sync, backup/restore, and online notifications use <strong>Google Firebase</strong> over HTTPS/TLS encryption.</li>
+          <li>Milkman Ledger displays in-app advertisements (including Native Video Ads) provided by <strong>Google AdMob</strong>, with user privacy consent handled via Google&rsquo;s <strong>User Messaging Platform (UMP)</strong>.</li>
+        </ul>
       </div>
 
       <h2>1. Information We Collect and Process</h2>
 
-      <h3>A. Information Stored Locally on Your Device</h3>
+      <h3>A. Information Stored Locally on Your Device (Offline-First Database)</h3>
       <p>
-        Milk Ledger uses an offline-first local database (Android Room) on your device to store the records you enter:
+        Milkman Ledger uses an on-device Android Room database to store the operational records you enter:
       </p>
       <ul>
-        <li><strong>Profile Information:</strong> Business/Dairy name, personal display name, optional profile photo (chosen via Android&rsquo;s system Photo Picker), and optional UPI ID.</li>
-        <li><strong>Ledger &amp; Party Records:</strong> Customer, Supplier, and Buyer names, WhatsApp phone numbers, milk types, session logs (Morning/Evening), quantities, rates, purchase/sale amounts, and payment records.</li>
+        <li><strong>Profile Information:</strong> Business/Dairy name, personal display name, optional profile photo (selected through Android&rsquo;s system Photo Picker), and optional UPI ID.</li>
+        <li><strong>Ledger, Demand &amp; Party Records:</strong> Customer, Supplier, and Buyer names, WhatsApp phone numbers, milk types (Cow/Buffalo), session logs (Morning/Evening), daily and temporary milk demand schedules, custom rates, sale/purchase entries, and payment records.</li>
         <li><strong>App Lock &amp; Security Credentials:</strong> Your 4-digit PIN and answers to 3 recovery security questions are converted into irreversible SHA-256 cryptographic hashes locally on your device. Plaintext PINs and recovery answers are never transmitted to any server.</li>
-        <li><strong>Local Backup Snapshots:</strong> Offline backup files saved in internal storage or exported to a location of your choice.</li>
+        <li><strong>Local Backups &amp; Exported PDFs:</strong> Local backup snapshots saved in internal app storage and PDF Account Registers or statements generated at your request.</li>
       </ul>
 
-      <h3>B. Information Processed via Online Server (Optional / Online Roles)</h3>
+      <h3>B. Information Processed via Online Cloud Services (Optional / Online Roles)</h3>
       <p>
-        When you sign in with Google to use Milkman Online Sync, Gmail Cloud Restore, or the Customer/Supplier Online
-        dashboards, the following data is processed through Google Firebase services:
+        When you sign in with Google to use Milkman Online Sync, Gmail Cloud Restore, or the Customer Online / Supplier
+        Online dashboards, the following data is processed using Google Firebase:
       </p>
       <ul>
-        <li><strong>Google Account Details:</strong> Your Google email address and unique Firebase User ID (UID) to authenticate your session, link authorized online accounts, and enable cloud backup/restore.</li>
-        <li><strong>Masked Contact Identifiers:</strong> Full WhatsApp phone numbers remain strictly on the Milkman&rsquo;s device. Only masked identifiers (such as the last 4 digits, e.g., <code>******XXXX</code>) are stored on the online server to match linked accounts securely.</li>
-        <li><strong>Synced Ledger Entries &amp; Notifications:</strong> Milk sale, purchase, amendment, and payment entries synced to your online diary, along with push notification payloads (up to the last 10 notifications shown in Notification History) and Firebase Cloud Messaging (FCM) device tokens for instant alert delivery.</li>
+        <li><strong>Google Account Identifiers:</strong> Your Google email address and unique Firebase User ID (UID) to authenticate your account, enforce access control, and enable cloud backup and restore.</li>
+        <li><strong>Masked Contact Identifiers:</strong> Full WhatsApp phone numbers stay on the Milkman&rsquo;s device. Only masked suffixes (e.g., <code>******1234</code>) and generated Unique IDs are stored in Cloud Firestore to securely pair linked accounts.</li>
+        <li><strong>Synced Dairy Records:</strong> Milk sale, purchase, amendment, payment, standing demand, and temporary demand entries synced between a Milkman and linked online Customers or Suppliers.</li>
+        <li><strong>Push Notification Data:</strong> Firebase Cloud Messaging (FCM) device registration tokens and notification history payloads (up to the last 25 alerts) to deliver real-time updates for entries, demand changes, and payments.</li>
       </ul>
 
-      <h2>2. How We Use Your Information</h2>
-      <ul>
-        <li>To record, calculate, and display daily milk sales, purchases, dues, summaries, and payment history.</li>
-        <li>To synchronize entries between a Milkman&rsquo;s ledger and linked Customer Online or Supplier Online accounts.</li>
-        <li>To send instant push notifications when a fresh entry, amendment, or payment is recorded.</li>
-        <li>To allow you to create local backups, export statements, or restore your Milkman records using your signed-in Google account.</li>
-        <li>To protect your ledger with local PIN, recovery questions, and optional device biometric unlock.</li>
-      </ul>
+      <h3>C. Advertising &amp; Device Information (Google AdMob)</h3>
+      <div class="ad-box">
+        <p style="margin-bottom: 6px;">
+          <strong>Third-Party Advertising Disclosure:</strong> Milkman Ledger displays advertisements, including
+          <strong>Native Video Ads</strong> on dashboard home screens, served by <strong>Google AdMob</strong> (Google
+          Mobile Ads SDK).
+        </p>
+        <p style="margin-bottom: 0;">
+          To serve ads, measure ad performance, cap frequency, and prevent fraud, Google AdMob may automatically
+          collect and process certain device and interaction data, including your <strong>Android Advertising ID
+          (<code>AD_ID</code>)</strong>, IP address (used to estimate coarse/general location), device type, operating
+          system version, app interaction events (ad impressions, video playback events, clicks), and diagnostic crash
+          data.
+        </p>
+      </div>
 
-      <h2>3. Device Permissions Used</h2>
-      <p>Milk Ledger requests only the permissions strictly necessary for its features:</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Permission</th>
-            <th>Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Internet &amp; Network State</strong><br />(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
-            <td>Used for Google Sign-In, Firebase Firestore online sync, Gmail cloud restore, and receiving push notifications.</td>
-          </tr>
-          <tr>
-            <td><strong>Contacts (Optional)</strong><br />(<code>READ_CONTACTS</code>)</td>
-            <td>Used only when you explicitly choose to pick a customer or supplier&rsquo;s name and phone number from your phonebook. We never upload, scan, or share your contact list.</td>
-          </tr>
-          <tr>
-            <td><strong>Biometric Hardware (Optional)</strong><br />(<code>USE_BIOMETRIC</code>)</td>
-            <td>Used solely to unlock the app locally with your device&rsquo;s fingerprint or biometric prompt. Milk Ledger never accesses or stores raw biometric data.</td>
-          </tr>
-          <tr>
-            <td><strong>Notifications (Optional)</strong><br />(<code>POST_NOTIFICATIONS</code>)</td>
-            <td>Used on Android 13+ devices to deliver instant alerts when new or updated milk entries and payments are posted.</td>
-          </tr>
-          <tr>
-            <td><strong>Run at Startup</strong><br />(<code>RECEIVE_BOOT_COMPLETED</code>)</td>
-            <td>Restores background notification listeners after your device restarts so linked Customers and Suppliers continue receiving instant alerts.</td>
-          </tr>
-        </tbody>
-      </table>
+      <h2>2. Advertising Consent &amp; Opt-Out Choices</h2>
       <p>
-        <strong>Photos &amp; Media:</strong> Milk Ledger uses Android&rsquo;s built-in Photo Picker for selecting profile photos and
-        does not request broad storage or media permissions.
+        We use Google&rsquo;s <strong>User Messaging Platform (UMP) SDK</strong> to request and manage advertising
+        consent where required by law (including the European Economic Area (EEA), United Kingdom, Switzerland, and
+        applicable U.S. state privacy regulations).
+      </p>
+      <ul>
+        <li><strong>Personalized vs. Non-Personalized Ads:</strong> Depending on your region and consent choices, Google AdMob may show either personalized or non-personalized ads.</li>
+        <li><strong>Reset or Delete Advertising ID:</strong> You can opt out of ad personalization or reset/delete your Android Advertising ID at any time in your device settings: <strong>Settings &rarr; Google &rarr; Ads</strong> (or <strong>Settings &rarr; Privacy &rarr; Ads</strong>).</li>
+        <li><strong>Google Ad Controls:</strong> You can also manage Google ad personalization preferences at <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</li>
+      </ul>
+
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li>To record, calculate, summarize, and export daily milk sales, purchases, demands, rates, dues, and payment histories.</li>
+        <li>To synchronize dairy ledger records and demand updates between a Milkman and linked Customer Online or Supplier Online users.</li>
+        <li>To send real-time push alerts when milk entries, demand changes, amendments, or payments occur.</li>
+        <li>To provide local backup/restore and Google account cloud recovery.</li>
+        <li>To protect local access via SHA-256 hashed PIN lock, recovery questions, and optional device biometric authentication.</li>
+        <li>To display and measure in-app advertisements through Google AdMob to support ongoing app development and maintenance.</li>
+      </ul>
+
+      <h2>4. Google Play Data Safety Summary</h2>
+      <p>
+        The table below summarizes how Milkman Ledger handles user data in alignment with the Google Play Console Data
+        Safety section:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Specific Data</th>
+              <th>Collected / Shared</th>
+              <th>Purpose</th>
+              <th>Encrypted in Transit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Personal Info</strong></td>
+              <td>Google Email Address, User ID (UID), Business/Display Name</td>
+              <td>Collected (Online roles / Sign-In)</td>
+              <td>Account management, authentication, cloud sync &amp; restore</td>
+              <td>Yes (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td><strong>App Info &amp; Ledger Records</strong></td>
+              <td>Milk sales, purchases, demands, rates, payments, masked phone suffixes</td>
+              <td>Collected (when Cloud Sync is used)</td>
+              <td>Core app functionality &amp; online ledger synchronization</td>
+              <td>Yes (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td><strong>Device or Other IDs</strong></td>
+              <td>Android Advertising ID (<code>AD_ID</code>), FCM device token</td>
+              <td>Collected &amp; Shared with Google AdMob (<code>AD_ID</code>); Collected for FCM</td>
+              <td>Advertising, ad measurement &amp; fraud prevention; push notifications</td>
+              <td>Yes (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td><strong>App Activity &amp; Diagnostics</strong></td>
+              <td>Ad views, video ad interactions, SDK crash/performance logs</td>
+              <td>Collected &amp; Shared with Google AdMob / Firebase</td>
+              <td>Advertising performance, analytics, fraud prevention &amp; app stability</td>
+              <td>Yes (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td><strong>Contacts &amp; Photos</strong></td>
+              <td>Single picked contact name/number; single picked profile photo</td>
+              <td>Not collected on server (stored locally on device only)</td>
+              <td>Convenience when adding a party or setting a profile avatar</td>
+              <td>N/A (On-device only)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5. Android Permissions Used</h2>
+      <p>Milkman Ledger requests only permissions required for its core features and ad delivery:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Type</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Internet &amp; Network State</strong><br /><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Normal</td>
+              <td>Required for Google Sign-In, Firebase Firestore sync, cloud restore, push notifications, and loading Google AdMob ads.</td>
+            </tr>
+            <tr>
+              <td><strong>Advertising ID</strong><br /><code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>Normal</td>
+              <td>Used by Google AdMob to deliver, measure, and prevent fraud in in-app Native Video Ads (respecting your device ad settings and UMP consent).</td>
+            </tr>
+            <tr>
+              <td><strong>Contacts</strong><br /><code>READ_CONTACTS</code></td>
+              <td>Optional (Runtime)</td>
+              <td>Used only when you explicitly choose to pick a customer or supplier from your phonebook. We never scan, upload, or share your contact list.</td>
+            </tr>
+            <tr>
+              <td><strong>Biometric Hardware</strong><br /><code>USE_BIOMETRIC</code></td>
+              <td>Normal / System Prompt</td>
+              <td>Used solely to unlock the app locally with your device&rsquo;s fingerprint or biometric lock. Raw biometric data is never accessed or stored by the app.</td>
+            </tr>
+            <tr>
+              <td><strong>Notifications</strong><br /><code>POST_NOTIFICATIONS</code></td>
+              <td>Optional (Runtime, Android 13+)</td>
+              <td>Delivers instant alerts when new or updated milk entries, demands, or payments are posted.</td>
+            </tr>
+            <tr>
+              <td><strong>Run at Startup</strong><br /><code>RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Normal</td>
+              <td>Restores background alert listeners after device reboot so linked Customers and Suppliers continue receiving ledger notifications.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Photos &amp; Media:</strong> Milkman Ledger uses Android&rsquo;s zero-permission system Photo Picker for
+        selecting optional profile pictures and does not request broad storage or media library permissions.
       </p>
 
-      <h2>4. Third-Party Services &amp; External App Integrations</h2>
+      <h2>6. Third-Party Services &amp; External App Integrations</h2>
       <ul>
         <li>
-          <strong>Google Firebase (Authentication, Cloud Firestore &amp; Cloud Messaging):</strong> Used for secure Google
-          Sign-In, real-time online diary synchronization, cloud restore, and instant push notifications. Data handled by
-          Google Firebase is governed by the
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+          <strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Provides in-app Native Video Ads and
+          privacy consent management. Learn more in the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>,
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a>, and
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Apps</a>.
+        </li>
+        <li>
+          <strong>Google Firebase (Authentication, Cloud Firestore &amp; Cloud Messaging):</strong> Provides secure
+          Google Sign-In, cloud ledger synchronization, cloud backup/restore, and push notifications. Governed by the
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security Policy</a>
+          and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
         </li>
         <li>
           <strong>UPI Payment Apps (e.g., Google Pay, PhonePe, Paytm, BHIM):</strong> When you initiate a UPI payment,
-          Milk Ledger opens your chosen UPI app via an Android UPI intent pre-filled with the payee UPI ID, name, and
-          amount. Milk Ledger does <strong>not</strong> process payments, access your bank account, or collect banking
-          credentials or UPI PINs.
+          Milkman Ledger launches your selected UPI app via an Android UPI intent pre-filled with payee UPI ID, name,
+          and amount. Milkman Ledger does <strong>not</strong> process financial transactions, connect to bank accounts,
+          or collect banking credentials or UPI PINs.
         </li>
         <li>
-          <strong>WhatsApp / WhatsApp Business:</strong> When you tap to share a statement or payment reminder, Milk
-          Ledger opens WhatsApp with the generated summary or PDF file. Nothing is sent automatically without your
-          explicit action inside WhatsApp.
+          <strong>WhatsApp / WhatsApp Business:</strong> When you choose to share an onboarding Unique ID, statement,
+          PDF register, or payment reminder, Milkman Ledger opens WhatsApp with pre-filled content. Messages are never
+          sent automatically without your explicit confirmation inside WhatsApp.
         </li>
       </ul>
 
-      <h2>5. Data Security</h2>
+      <h2>7. Data Security</h2>
       <ul>
-        <li>All online communication between Milk Ledger and Firebase is encrypted in transit using HTTPS/TLS.</li>
-        <li>Access to cloud records is protected by Firebase Authentication and strict server-side Firestore Security Rules so only authorized accounts can access their respective diaries.</li>
-        <li>Local app access is protected by a SHA-256 hashed 4-digit PIN and optional Android Biometric authentication.</li>
-        <li>Android cloud auto-backup (<code>allowBackup</code>) is disabled in the app manifest to prevent unintended third-party extraction of local ledger files.</li>
+        <li>All data transmitted between Milkman Ledger, Firebase, and Google AdMob is encrypted in transit using HTTPS/TLS.</li>
+        <li>Cloud Firestore data is protected by Firebase Authentication and strict server-side Security Rules so only authorized accounts can read or write their respective dairy records.</li>
+        <li>Local app access is protected by a SHA-256 hashed 4-digit PIN, security recovery questions, and optional Android Biometric lock.</li>
+        <li>Android cloud auto-backup (<code>android:allowBackup="false"</code>) is disabled to prevent unintended third-party extraction of local database files.</li>
       </ul>
 
-      <h2>6. Data Retention &amp; Deletion</h2>
+      <h2>8. Data Retention &amp; Account Deletion</h2>
       <ul>
-        <li><strong>Automatic 1-Year Local Cleanup:</strong> Milk Ledger includes an optional setting to automatically delete local sales, purchase, and payment records older than 365 days.</li>
-        <li><strong>In-App Control:</strong> You can edit or delete individual customers, suppliers, transactions, and saved internal backups directly within the app, or unlink your online account and sign out of Google at any time from Settings.</li>
-        <li><strong>Local Data Removal:</strong> Uninstalling Milk Ledger permanently removes all locally stored Room database records and internal backup snapshots from your device.</li>
-        <li><strong>Cloud Account &amp; Data Deletion Requests:</strong> To request permanent deletion of all cloud-synced records associated with your Google account from our Firebase Firestore servers, please email us at the contact address below from your registered email address. Verified deletion requests are processed within 30 days.</li>
+        <li><strong>Automatic 1-Year Local Cleanup:</strong> Milkman Ledger includes an optional setting to automatically purge local sales, purchase, and payment records older than 365 days.</li>
+        <li><strong>In-App Controls:</strong> You may edit or delete customers, suppliers, transactions, notifications, and local backups directly inside the app, or sign out and disconnect online accounts from Settings at any time.</li>
+        <li><strong>Deleting Local Device Data:</strong> Uninstalling Milkman Ledger or clearing app storage in Android Settings permanently erases all local Room database records and internal backups.</li>
+        <li>
+          <strong>Cloud Account &amp; Data Deletion:</strong> To request permanent deletion of your Firebase
+          Authentication account and all cloud-synced dairy records, visit our
+          <a href="delete-account.html">Account &amp; Data Deletion Page</a> or email us at the address below from your
+          registered Google email address. Verified requests are completed within <strong>30 days</strong>.
+        </li>
       </ul>
 
-      <h2>7. Children&rsquo;s Privacy</h2>
+      <h2>9. Your Privacy Rights</h2>
       <p>
-        Milk Ledger is a business and household ledger utility not directed to children under the age of 13 (or the
-        minimum age of digital consent in your jurisdiction). We do not knowingly collect personal information from
-        children. If you believe a child has provided personal data through the app, please contact us so we can delete
-        it promptly.
+        Depending on your location (including India under the DPDP Act, the EEA/UK under GDPR, or U.S. states under
+        CCPA/CPRA), you may have the right to:
+      </p>
+      <ul>
+        <li>Access, export, or correct the personal and ledger data associated with your account.</li>
+        <li>Request deletion of your account and cloud-synced data.</li>
+        <li>Withdraw consent or opt out of personalized advertising via your device settings or UMP privacy choices.</li>
+        <li>File a complaint with your local data protection authority if you believe your privacy rights have been infringed.</li>
+      </ul>
+
+      <h2>10. Children&rsquo;s Privacy</h2>
+      <p>
+        Milkman Ledger is a business and household bookkeeping utility intended for adult users and is <strong>not
+        directed to children under the age of 13</strong> (or the minimum age of digital consent in your jurisdiction).
+        We do not knowingly collect personal information from children. If you believe a child has provided personal
+        data through the app, please contact us immediately so we can delete it promptly.
       </p>
 
-      <h2>8. Changes to This Privacy Policy</h2>
+      <h2>11. Changes to This Privacy Policy</h2>
       <p>
-        We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes
-        will be posted on this page with an updated &ldquo;Effective Date.&rdquo; Continued use of Milk Ledger after
-        changes are published constitutes acceptance of the revised policy.
+        We may update this Privacy Policy periodically to reflect new app features, SDK updates, or legal requirements.
+        Updates will be published on this page with a revised &ldquo;Effective Date.&rdquo; Continued use of Milkman
+        Ledger after changes take effect constitutes acceptance of the updated policy.
       </p>
 
-      <h2>9. Contact Us</h2>
+      <h2>12. Contact Us</h2>
       <p>
-        If you have any questions, privacy concerns, or data deletion requests regarding <strong>Milk Ledger</strong>,
+        If you have any questions, privacy inquiries, or data deletion requests regarding <strong>Milkman Ledger</strong>,
         please contact us:
       </p>
       <ul>
         <li><strong>Developer:</strong> Cyberfare Tech</li>
-        <li><strong>Email:</strong> <a href="mailto:support@cyberfaretech.com">support@cyberfaretech.com</a></li>
+        <li><strong>App Package:</strong> <code>com.cyberfaretech.androidapp.milkledger</code></li>
+        <li><strong>Email:</strong> <a href="mailto:ravvvinder@gmail.com">ravvvinder@gmail.com</a></li>
+        <li><strong>Account Deletion Portal:</strong> <a href="https://ravvvinder.github.io/delete_account_data/">https://ravvvinder.github.io/delete_account_data/</a></li>
       </ul>
     </div>
 
